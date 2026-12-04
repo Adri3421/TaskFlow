@@ -66,3 +66,13 @@ button:hover {
     justify-content: space-between;
     align-items: center;
 }   
+
+#Tasklist li.completed {
+    text-decoration: line-through;
+    color: #999999;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #999;
+}   
